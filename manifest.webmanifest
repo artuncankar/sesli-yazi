@@ -1,0 +1,13 @@
+{
+  "name": "Sesli Yazı",
+  "short_name": "Sesli Yazı",
+  "lang": "tr",
+  "start_url": "./",
+  "scope": "./",
+  "display": "minimal-ui",
+  "background_color": "#07090d",
+  "theme_color": "#07090d",
+  "icons": [
+    { "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ]
+}
